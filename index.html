@@ -1,48 +1,319 @@
-
-<html lang="en">
+<!DOCTYPE html>
+<html lang="sq">
 <head>
-   <title>Projekt</title>
-   <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebCraft Studio - Krijojmë Website-e Profesionale</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
-    <header>
-        <div> 
-            <img src="website.jpeg" alt="">
-                <a href="Rreth">Rreth</a>
-                <a href="Sherbimet">Sherbimet</a>
-                <a href="Kontaktet">Kontaktet</a>
-                
-        </div>
-    </header>
-    <h1>Kush Jemi Ne</h1>
-    <h2>Ne jemi nje kompani shumevjecare me ekperienc ne tregje te ndryshme</h2>
-    <h1>Sherbimet</h1>
-    <section>
-        <div>
-            <h1>Sherbimi 1</h1>
-        </div>
-        <div>
-            <h1>Sherbimi 2</h1>
-        </div>
-        <div>
-            <h1>Sherbimi 3</h1>
 
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">WebCraft<span>Studio</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">Rreth Nesh</a></li>
+          <li><a href="#services">Shërbimet</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Çmimet</a></li>
+          <li><a href="#contact" class="btn btn-nav">Na Kontaktoni</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Agjenci Dixhitale Profesionale</span>
+      <h1>Ndërtojmë Website-e që <span class="highlight">Rrisin Biznesin</span> Tuaj</h1>
+      <p>Dizajn modern, performancë e lartë dhe rezultate reale. Nga landing page deri tek platformat e plota e-commerce.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Fillo Projektin</a>
+        <a href="#portfolio" class="btn btn-outline">Shiko Portfolio</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>150+</strong><span>Projekte</span></div>
+        <div class="stat"><strong>98%</strong><span>Klientë të Kënaqur</span></div>
+        <div class="stat"><strong>5+</strong><span>Vite Eksperiencë</span></div>
+      </div>
+    </div>
+    <div class="hero-bg-shape"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <svg viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="420" height="320" rx="20" fill="#0f172a"/>
+          <rect x="20" y="20" width="380" height="240" rx="10" fill="#1e293b"/>
+          <!-- browser bar -->
+          <rect x="20" y="20" width="380" height="36" rx="10" fill="#334155"/>
+          <circle cx="44" cy="38" r="6" fill="#ef4444"/>
+          <circle cx="62" cy="38" r="6" fill="#f59e0b"/>
+          <circle cx="80" cy="38" r="6" fill="#22c55e"/>
+          <rect x="100" y="28" width="200" height="18" rx="9" fill="#1e293b"/>
+          <!-- content lines -->
+          <rect x="40" y="76" width="100" height="12" rx="6" fill="#6366f1"/>
+          <rect x="40" y="98" width="240" height="8" rx="4" fill="#475569"/>
+          <rect x="40" y="114" width="200" height="8" rx="4" fill="#475569"/>
+          <rect x="40" y="130" width="220" height="8" rx="4" fill="#475569"/>
+          <rect x="40" y="160" width="90" height="32" rx="8" fill="#6366f1"/>
+          <rect x="145" y="160" width="90" height="32" rx="8" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+          <!-- decorative box -->
+          <rect x="270" y="70" width="110" height="110" rx="12" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+          <circle cx="325" cy="108" r="24" fill="#6366f1" opacity="0.3"/>
+          <circle cx="325" cy="108" r="14" fill="#6366f1"/>
+          <rect x="295" y="142" width="60" height="8" rx="4" fill="#475569"/>
+          <rect x="305" y="155" width="40" height="6" rx="3" fill="#475569"/>
+          <!-- bottom bar -->
+          <rect x="20" y="260" width="380" height="40" rx="10" fill="#1e293b" opacity="0.5"/>
+          <rect x="40" y="272" width="60" height="16" rx="4" fill="#6366f1" opacity="0.6"/>
+          <rect x="115" y="272" width="60" height="16" rx="4" fill="#334155"/>
+          <rect x="190" y="272" width="60" height="16" rx="4" fill="#334155"/>
+          <text x="210" y="308" text-anchor="middle" fill="#6366f1" font-size="13" font-family="Inter, sans-serif" font-weight="600">WebCraft Studio</text>
+        </svg>
+      </div>
+      <div class="about-text">
+        <span class="section-label">Rreth Nesh</span>
+        <h2>Ne Jemi Partnerët Tuaj Dixhitalë</h2>
+        <p>WebCraft Studio është një agjenci e specializuar në krijimin e website-ve profesionale, aplikacioneve web dhe zgjidhjeve dixhitale për biznese të çdo madhësie.</p>
+        <p>Ekipi ynë i ekspertëve kombinon kreativitetin me teknologjinë e fundit për të ofruar produkte që jo vetëm duken mirë, por edhe performojnë shkëlqyeshëm.</p>
+        <ul class="about-features">
+          <li><span class="check">✓</span> Dizajn Responsiv për të gjitha pajisjet</li>
+          <li><span class="check">✓</span> Optimizim SEO i integruar</li>
+          <li><span class="check">✓</span> Shpejtësi e lartë ngarkimi</li>
+          <li><span class="check">✓</span> Suport teknik 24/7</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Shërbimet Tona</span>
+        <h2>Çfarë Ofrojmë</h2>
+        <p>Zgjidhje të plota dixhitale të adaptuara sipas nevojave të biznesit tuaj.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Dizajn UI/UX</h3>
+          <p>Interface intuitive dhe tërheqëse vizualisht që rrisin konvertimin e vizitorëve në klientë.</p>
         </div>
-        <div>
-            <h1>Sherbimi 4</h1>
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Zhvillim Web</h3>
+          <p>Website-e të shpejta dhe të sigurta me teknologjitë më moderne si React, Next.js dhe Node.js.</p>
         </div>
-    </section>
-    <section1>
-        <h1>Kontakto</h1>
-        <form>
-            <input type="text" name="emri">
-            <input type="text" email="email">
-            <textarea placeholder="Mesazhi" required></textarea>
-            <button>Dergo</button>
-        </form>
-    </section1>
-    <footer>
-        <p>2025 Emri i faqes.Te gjitha te drejtat</p>
-    </footer>
+        <div class="service-card">
+          <div class="service-icon">🛒</div>
+          <h3>E-Commerce</h3>
+          <p>Dyqane online të plota me menaxhim produktesh, pagesa të sigurta dhe panel administrimi.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Aplikacione Mobile</h3>
+          <p>Aplikacione native dhe hybrid për iOS dhe Android me performancë të lartë.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔍</div>
+          <h3>SEO & Marketing</h3>
+          <p>Strategji SEO dhe marketing dixhital për të rritur vizibilitetin tuaj online.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Mirëmbajtje</h3>
+          <p>Suport teknik i vazhdueshëm, përditësime dhe monitorim 24/7 i website-it tuaj.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Portfolio</span>
+        <h2>Punët Tona të Fundit</h2>
+        <p>Disa nga projektet që kemi realizuar me sukses.</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <span>E-Commerce</span>
+          </div>
+          <div class="portfolio-info">
+            <h4>ShopAlba.al</h4>
+            <p>Dyqan online me 500+ produkte dhe sistem pagese të integruar.</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <span>Corporate</span>
+          </div>
+          <div class="portfolio-info">
+            <h4>TechCorp Solutions</h4>
+            <p>Website korporativ me blog dhe portal klientësh.</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+            <span>Restaurant</span>
+          </div>
+          <div class="portfolio-info">
+            <h4>Restoranti Ora</h4>
+            <p>Website restoranti me sistem rezervimesh online.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Çmimet</span>
+        <h2>Paketa të Përballueshme</h2>
+        <p>Zgjidhni paketën që i përshtatet më mirë biznesit tuaj.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price"><span>€</span>299</div>
+          <div class="plan-period">pagim një herë</div>
+          <ul class="plan-features">
+            <li>✓ Deri 5 faqe</li>
+            <li>✓ Dizajn responsiv</li>
+            <li>✓ Optimizim SEO bazë</li>
+            <li>✓ Formular kontakti</li>
+            <li>✓ 1 muaj suport</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Zgjidh Planin</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="popular-badge">Më Popullori</div>
+          <div class="plan-name">Business</div>
+          <div class="plan-price"><span>€</span>699</div>
+          <div class="plan-period">pagim një herë</div>
+          <ul class="plan-features">
+            <li>✓ Deri 15 faqe</li>
+            <li>✓ Dizajn custom</li>
+            <li>✓ SEO i avancuar</li>
+            <li>✓ Blog & CMS</li>
+            <li>✓ Integrime sociale</li>
+            <li>✓ 3 muaj suport</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Zgjidh Planin</a>
+        </div>
+        <div class="pricing-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price"><span>€</span>1499</div>
+          <div class="plan-period">pagim një herë</div>
+          <ul class="plan-features">
+            <li>✓ Faqe pa limit</li>
+            <li>✓ E-Commerce</li>
+            <li>✓ SEO premium</li>
+            <li>✓ Dashboard analytics</li>
+            <li>✓ Integrime API</li>
+            <li>✓ 12 muaj suport</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Zgjidh Planin</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-label">Na Kontaktoni</span>
+        <h2>Le të Fillojmë Bashkëpunimin</h2>
+        <p>Keni një ide apo projekt? Na tregoni dhe do t'ju kthejmë përgjigje brenda 24 orëve.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="icon">📧</span>
+            <span>info@webcraftstudio.al</span>
+          </div>
+          <div class="contact-item">
+            <span class="icon">📞</span>
+            <span>+355 69 123 4567</span>
+          </div>
+          <div class="contact-item">
+            <span class="icon">📍</span>
+            <span>Rruga e Kavajës, Tiranë, Shqipëri</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Emri Juaj" required />
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email Juaj" required />
+        </div>
+        <div class="form-group">
+          <select id="service">
+            <option value="">Zgjidhni Shërbimin</option>
+            <option value="web">Zhvillim Web</option>
+            <option value="ecommerce">E-Commerce</option>
+            <option value="mobile">Aplikacion Mobile</option>
+            <option value="seo">SEO & Marketing</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea id="message" rows="4" placeholder="Përshkruani projektin tuaj..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Dërgo Mesazhin</button>
+        <div class="form-success" id="formSuccess">Mesazhi u dërgua me sukses! Do t'ju kontaktojmë së shpejti.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">WebCraft<span>Studio</span></a>
+        <p>Ndërtojmë prezencën tuaj dixhitale me pasion dhe profesionalizëm.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Lidhje të Shpejta</h4>
+        <ul>
+          <li><a href="#about">Rreth Nesh</a></li>
+          <li><a href="#services">Shërbimet</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Çmimet</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Na Ndiqni</h4>
+        <div class="social-links">
+          <a href="#" class="social-btn">FB</a>
+          <a href="#" class="social-btn">IG</a>
+          <a href="#" class="social-btn">LI</a>
+          <a href="#" class="social-btn">TW</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 WebCraft Studio. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
